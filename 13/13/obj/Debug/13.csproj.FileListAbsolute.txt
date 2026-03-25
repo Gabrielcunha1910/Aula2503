@@ -1,0 +1,7 @@
+C:\Users\gabriel.ctavares2\source\repos\13\13\obj\Debug\13.csproj.AssemblyReference.cache
+C:\Users\gabriel.ctavares2\source\repos\13\13\obj\Debug\13.csproj.CoreCompileInputs.cache
+C:\Users\gabriel.ctavares2\source\repos\13\13\bin\Debug\13.exe.config
+C:\Users\gabriel.ctavares2\source\repos\13\13\bin\Debug\13.exe
+C:\Users\gabriel.ctavares2\source\repos\13\13\bin\Debug\13.pdb
+C:\Users\gabriel.ctavares2\source\repos\13\13\obj\Debug\13.exe
+C:\Users\gabriel.ctavares2\source\repos\13\13\obj\Debug\13.pdb

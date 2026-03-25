@@ -1,0 +1,7 @@
+C:\Users\gabriel.ctavares2\source\repos\21\21\bin\Debug\21.exe.config
+C:\Users\gabriel.ctavares2\source\repos\21\21\bin\Debug\21.exe
+C:\Users\gabriel.ctavares2\source\repos\21\21\bin\Debug\21.pdb
+C:\Users\gabriel.ctavares2\source\repos\21\21\obj\Debug\21.csproj.AssemblyReference.cache
+C:\Users\gabriel.ctavares2\source\repos\21\21\obj\Debug\21.csproj.CoreCompileInputs.cache
+C:\Users\gabriel.ctavares2\source\repos\21\21\obj\Debug\21.exe
+C:\Users\gabriel.ctavares2\source\repos\21\21\obj\Debug\21.pdb

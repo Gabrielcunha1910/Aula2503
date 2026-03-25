@@ -1,0 +1,7 @@
+C:\Users\gabriel.ctavares2\source\repos\10\10\bin\Debug\10.exe.config
+C:\Users\gabriel.ctavares2\source\repos\10\10\bin\Debug\10.exe
+C:\Users\gabriel.ctavares2\source\repos\10\10\bin\Debug\10.pdb
+C:\Users\gabriel.ctavares2\source\repos\10\10\obj\Debug\10.csproj.AssemblyReference.cache
+C:\Users\gabriel.ctavares2\source\repos\10\10\obj\Debug\10.csproj.CoreCompileInputs.cache
+C:\Users\gabriel.ctavares2\source\repos\10\10\obj\Debug\10.exe
+C:\Users\gabriel.ctavares2\source\repos\10\10\obj\Debug\10.pdb

@@ -1,0 +1,7 @@
+C:\Users\gabriel.ctavares2\source\repos\04\04\bin\Debug\04.exe.config
+C:\Users\gabriel.ctavares2\source\repos\04\04\bin\Debug\04.exe
+C:\Users\gabriel.ctavares2\source\repos\04\04\bin\Debug\04.pdb
+C:\Users\gabriel.ctavares2\source\repos\04\04\obj\Debug\04.csproj.AssemblyReference.cache
+C:\Users\gabriel.ctavares2\source\repos\04\04\obj\Debug\04.csproj.CoreCompileInputs.cache
+C:\Users\gabriel.ctavares2\source\repos\04\04\obj\Debug\04.exe
+C:\Users\gabriel.ctavares2\source\repos\04\04\obj\Debug\04.pdb

@@ -1,0 +1,7 @@
+C:\Users\gabriel.ctavares2\source\repos\19\19\bin\Debug\19.exe.config
+C:\Users\gabriel.ctavares2\source\repos\19\19\bin\Debug\19.exe
+C:\Users\gabriel.ctavares2\source\repos\19\19\bin\Debug\19.pdb
+C:\Users\gabriel.ctavares2\source\repos\19\19\obj\Debug\19.csproj.AssemblyReference.cache
+C:\Users\gabriel.ctavares2\source\repos\19\19\obj\Debug\19.csproj.CoreCompileInputs.cache
+C:\Users\gabriel.ctavares2\source\repos\19\19\obj\Debug\19.exe
+C:\Users\gabriel.ctavares2\source\repos\19\19\obj\Debug\19.pdb
